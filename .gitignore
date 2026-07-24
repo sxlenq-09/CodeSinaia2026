@@ -4,3 +4,5 @@ __pycache__/
 .venv/
 !_Data/README.md
 _Data/
+.venv
+venv
